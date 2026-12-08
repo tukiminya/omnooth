@@ -1,7 +1,7 @@
 {
   "name": "omnooth",
   "private": true,
-  "packageManager": "pnpm@12.3.4",
+  "packageManager": "pnpm@12.26.0",
   "scripts": {
     "dev": "pnpm --dir design-review dev",
     "build": "pnpm --dir design-review build",

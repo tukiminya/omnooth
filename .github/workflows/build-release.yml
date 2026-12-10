@@ -41,7 +41,7 @@ jobs:
         uses: pnpm/setup@v2
         with:
           version: 12.26.0
-          runtime: node@24
+          runtime: node@26
           working-directory: desktop
           cache: true
           cache-dependency-path: desktop/pnpm-lock.yaml

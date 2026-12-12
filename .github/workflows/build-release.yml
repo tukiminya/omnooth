@@ -40,7 +40,7 @@ jobs:
       - name: Set up Node.js 24 and pnpm 12.3.4
         uses: pnpm/setup@v2
         with:
-          version: 12.26.0
+          version: 12.27.0
           runtime: node@24
           working-directory: desktop
           cache: true

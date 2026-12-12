@@ -9,7 +9,7 @@
     "test": "node --test server/*.test.mjs",
     "reviews": "node scripts/reviews.mjs"
   },
-  "packageManager": "pnpm@12.26.0",
+  "packageManager": "pnpm@12.27.0",
   "type": "module",
   "private": true,
   "engines": {
